@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092d23">
+  <meta name="description" content="An interactive recipe for a sparkling lemon and mint mojito.">
+  <title>Lemon &amp; Mint Mojito</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <main id="top">
+    <div class="scene">
+      <div class="light" aria-hidden="true"></div>
+      <header class="masthead">
+        <a class="brand" href="#top">Lemon &amp; Mint</a>
+        <a class="recipe-link" href="#recipe">View recipe</a>
+      </header>
+      <div class="stage" aria-hidden="true">
+        <div class="shadow"></div>
+        <div class="drink">
+          <div class="fill"><div class="bubbles"></div></div>
+        </div>
+        <img class="glass" src="assets/glass.png" alt="" width="1024" height="1536" fetchpriority="high">
+        <img class="sprite" id="art-lemon" src="assets/lemon.png" alt="">
+        <img class="sprite" id="art-mint" src="assets/mint.png" alt="">
+        <img class="sprite" id="art-spoon" src="assets/spoon.png" alt="">
+        <img class="sprite effect" id="art-sugar" src="assets/sugar.png" alt="">
+        <img class="sprite ice" id="art-ice-1" src="assets/ice.png" alt="">
+        <img class="sprite ice" id="art-ice-2" src="assets/ice.png" alt="">
+        <img class="sprite ice" id="art-ice-3" src="assets/ice.png" alt="">
+        <img class="sprite" id="art-pitcher" src="assets/pitcher.png" alt="">
+        <img class="sprite effect" id="art-stream" src="assets/stream.png" alt="">
+        <img class="sprite" id="art-garnish" src="assets/garnish.png" alt="">
+        <div class="sprite" id="art-straw"></div>
+      </div>
+      <section class="chapter right" id="lemon" aria-labelledby="lemon-title">
+        <div class="copy">
+          <p class="kicker">Lemon</p>
+          <h1 id="lemon-title">Bright from the <em>first squeeze.</em></h1>
+          <p>Start with a fresh lemon wedge for a tangy base.</p>
+        </div>
+        <p class="scroll-cue">Scroll to mix</p>
+      </section>
+      <section class="chapter left" id="mint" aria-labelledby="mint-title">
+        <div class="copy">
+          <p class="kicker">Mint</p>
+          <h2 id="mint-title">A cooler <em>note.</em></h2>
+          <p>Gently press the mint to release its fresh aroma.</p>
+        </div>
+        
+      </section>
+      <section class="chapter right" id="sugar" aria-labelledby="sugar-title">
+        <div class="copy">
+          <p class="kicker">Sugar</p>
+          <h2 id="sugar-title">A little <em>sweetness.</em></h2>
+          <p>A spoonful of sugar softens the sharp citrus.</p>
+        </div>
+        
+      </section>
+      <section class="chapter left" id="ice" aria-labelledby="ice-title">
+        <div class="copy">
+          <p class="kicker">Ice</p>
+          <h2 id="ice-title">Cold to the <em>last sip.</em></h2>
+          <p>Add clear ice and let the glass chill.</p>
+        </div>
+        
+      </section>
+      <section class="chapter right" id="soda" aria-labelledby="soda-title">
+        <div class="copy">
+          <p class="kicker">Soda</p>
+          <h2 id="soda-title">Let it <em>fizz.</em></h2>
+          <p>Pour chilled soda slowly and watch the bubbles rise.</p>
+        </div>
+        
+      </section>
+      <section class="chapter left" id="garnish" aria-labelledby="garnish-title">
+        <div class="copy">
+          <p class="kicker">Garnish</p>
+          <h2 id="garnish-title">Ready to <em>sip.</em></h2>
+          <p>Set a thin lemon wheel on the rim and slip in a drinking straw.</p>
+        </div>
+        
+      </section>
+    </div>
+    <nav class="steps" aria-label="Recipe steps">
+      <a href="#lemon" aria-label="Lemon" title="Lemon"></a>
+      <a href="#mint" aria-label="Mint" title="Mint"></a>
+      <a href="#sugar" aria-label="Sugar" title="Sugar"></a>
+      <a href="#ice" aria-label="Ice" title="Ice"></a>
+      <a href="#soda" aria-label="Soda" title="Soda"></a>
+      <a href="#garnish" aria-label="Garnish" title="Garnish"></a>
+    </nav>
+    <section class="recipe" id="recipe" aria-labelledby="recipe-title">
+      <div>
+        <p class="kicker">The recipe · One glass</p>
+        <h2 id="recipe-title">Lemon &amp; Mint<br><em>Mojito.</em></h2>
+        <p>An alcohol-free sparkling cooler.</p>
+        <a class="recipe-link" href="#top">Mix again</a>
+      </div>
+      <div>
+        <ul class="measurements">
+          <li><span>Fresh lemon</span><span>2 wedges</span></li>
+          <li><span>Fresh mint</span><span>6 leaves</span></li>
+          <li><span>Granulated sugar</span><span>1–2 tsp</span></li>
+          <li><span>Ice</span><span>3–4 cubes</span></li>
+          <li><span>Chilled sparkling soda</span><span>150 ml</span></li>
+          <li><span>Lemon wheel</span><span>1 slice</span></li>
+        </ul>
+        <p>Gently muddle the lemon, mint and sugar. Add the ice, top with soda and finish with the lemon wheel.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
